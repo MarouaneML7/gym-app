@@ -1,0 +1,24 @@
+{
+  "short_name": "GYM",
+  "name": "GYM",
+  "description": "Premium offline gym workout and calorie tracker based on the Return to Iron routine.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "background_color": "#030712",
+  "theme_color": "#ff5e3a",
+  "display": "standalone",
+  "orientation": "portrait"
+}
